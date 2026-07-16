@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discover RAMBO TECH's thoughtfully engineered laptops, tablets, and audio devices for modern work and play.">
+  <title>RAMBO TECH | Technology, Made Remarkable</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body data-page="home">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="logo" href="index.html" aria-label="RAMBO TECH home"><span class="logo-mark" aria-hidden="true">R</span><span>RAMBO <em>TECH</em></span></a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="primary-nav"><span class="sr-only">Open navigation menu</span><i></i><i></i></button>
+      <nav id="primary-nav" class="primary-nav" aria-label="Primary navigation">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="products.html">Products</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <a class="cart-link" href="products.html#collection" aria-label="View shopping selection"><span>Selection</span><b id="cart-count">0</b></a>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero">
+      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="container hero-layout">
+        <div class="hero-copy reveal">
+          <p class="eyebrow"><span></span> New generation technology</p>
+          <h1>Make room<br>for <em>remarkable.</em></h1>
+          <p class="hero-lead">Performance-forward devices crafted to move seamlessly between your ideas, your work, and everything after.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="products.html">Explore the collection <span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="#collection-preview">See the ecosystem <span aria-hidden="true">↓</span></a>
+          </div>
+          <dl class="hero-metrics" aria-label="RAMBO TECH highlights">
+            <div><dt>4.9/5</dt><dd>Customer rating</dd></div>
+            <div><dt>48h</dt><dd>Express delivery</dd></div>
+            <div><dt>2 yrs</dt><dd>Full coverage</dd></div>
+          </dl>
+        </div>
+        <div class="hero-product reveal reveal-delay">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <span class="product-kicker">NovaBook X15</span>
+          <img src="images/laptop.jfif" alt="Black and silver premium laptops displayed together">
+          <div class="floating-spec spec-one"><small>Processor</small><strong>Core Ultra 7</strong></div>
+          <div class="floating-spec spec-two"><small>Display</small><strong>165Hz QHD</strong></div>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#collection-preview"><span>Scroll to discover</span><i aria-hidden="true"></i></a>
+    </section>
+
+    <section id="collection-preview" class="section showcase-section">
+      <div class="container showcase-layout reveal-on-scroll">
+        <div><p class="eyebrow"><span></span> One connected collection</p><h2>Work brilliantly.<br>Listen deeply.<br>Create anywhere.</h2></div>
+        <div class="showcase-stack">
+          <figure class="mini-product"><img src="images/tablet.jfif" alt="Slim tablet propped on its integrated stand"><figcaption><span>NovaTab Air</span><small>Made to move</small></figcaption></figure>
+          <figure class="mini-product offset"><img src="images/headphones.jfif" alt="Black and red over-ear gaming headset with microphone"><figcaption><span>NovaSound Pro</span><small>Hear every detail</small></figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="time-banner" aria-live="polite"><div class="container time-layout"><p id="greeting">Welcome to RAMBO TECH.</p><p><span class="status-dot"></span> Online now · <time id="clock">Loading local time</time></p></div></section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-grid"><div><a class="logo footer-logo" href="index.html"><span class="logo-mark" aria-hidden="true">R</span><span>RAMBO <em>TECH</em></span></a><p>Technology, made remarkable.</p></div><div><h2>Explore</h2><a href="index.html">Home</a><a href="products.html">Products</a><a href="contact.html">Contact</a></div><div><h2>Support</h2><a href="contact.html">Product help</a><a href="contact.html">Shipping</a><a href="contact.html">Warranty</a></div><div class="footer-news"><h2>Stay in the loop</h2><p>New releases and thoughtful tech, occasionally.</p><a href="contact.html">Join the list <span>→</span></a></div></div><div class="container footer-bottom"><p>© <span class="current-year">2026</span> RAMBO TECH. All rights reserved.</p><p>Designed for what is next.</p></div></footer>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

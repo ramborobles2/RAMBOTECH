@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact RAMBO TECH for product recommendations, order support, warranty assistance, and partnership inquiries.">
+  <title>Contact Our Technology Experts | RAMBO TECH</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css"><script src="script.js" defer></script>
+</head>
+<body data-page="contact">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header solid"><div class="container nav-wrap"><a class="logo" href="index.html" aria-label="RAMBO TECH home"><span class="logo-mark" aria-hidden="true">R</span><span>RAMBO <em>TECH</em></span></a><button class="menu-button" type="button" aria-expanded="false" aria-controls="primary-nav"><span class="sr-only">Open navigation menu</span><i></i><i></i></button><nav id="primary-nav" class="primary-nav" aria-label="Primary navigation"><a href="index.html">Home</a><a href="products.html">Products</a><a href="contact.html" aria-current="page">Contact</a></nav><a class="cart-link" href="products.html#collection" aria-label="View shopping selection"><span>Selection</span><b id="cart-count">0</b></a></div></header>
+  <main id="main-content">
+    <section class="contact-hero"><div class="contact-orb" aria-hidden="true"></div><div class="container"><p class="eyebrow"><span></span> Human support, always</p><h1>Let’s solve it<br><em>together.</em></h1></div></section>
+    <section class="section section-light contact-section"><div class="container contact-layout">
+      <div class="contact-copy reveal-on-scroll"><p class="contact-lead">Questions, recommendations, or support—we are here to make technology feel simpler.</p><div class="contact-method"><p>Talk to us</p><a href="tel:09296224707">09296224707</a><span>Monday–Saturday · 9:00–18:00</span></div><div class="contact-method"><p>Write to us</p><a href="mailto:ramborobles2@gmail.com">ramborobles2@gmail.com</a><span>Replies within one business day</span></div><div class="support-note"><span aria-hidden="true">✓</span><p><strong>Already own a RAMBO TECH device?</strong><br>Include your model and order number for faster help.</p></div></div>
+      <form id="contactForm" class="contact-form reveal-on-scroll" novalidate>
+        <div class="form-heading"><p class="eyebrow dark"><span></span> Send a message</p><h2>How can we help?</h2><p>Required fields are marked with an asterisk.</p></div>
+        <div class="form-row"><div class="field"><label for="name">Full name *</label><input type="text" id="name" name="name" autocomplete="name" required aria-describedby="name-error"><small class="field-error" id="name-error"></small></div><div class="field"><label for="email">Email address *</label><input type="email" id="email" name="email" autocomplete="email" required aria-describedby="email-error"><small class="field-error" id="email-error"></small></div></div>
+        <div class="field"><label for="subject">What is this about? *</label><select id="subject" name="subject" required aria-describedby="subject-error"><option value="">Choose a topic</option><option>Product recommendation</option><option>Order or shipping</option><option>Technical support</option><option>Warranty claim</option><option>Partnership</option></select><small class="field-error" id="subject-error"></small></div>
+        <div class="field"><label for="message">Your message *</label><textarea id="message" name="message" rows="5" required minlength="10" placeholder="Tell us a little more..." aria-describedby="message-error"></textarea><small class="field-error" id="message-error"></small></div>
+        <label class="consent"><input type="checkbox" id="consent" name="consent" required aria-describedby="consent-error"><span>I agree to be contacted about this request. *</span></label><small class="field-error" id="consent-error"></small>
+        <button class="button button-primary form-submit" type="submit">Send message <span aria-hidden="true">↗</span></button>
+        <div id="formMessage" class="form-message" role="status" aria-live="polite"></div>
+      </form>
+    </div></section>
+  </main>
+  <footer class="site-footer"><div class="container footer-grid"><div><a class="logo footer-logo" href="index.html"><span class="logo-mark" aria-hidden="true">R</span><span>RAMBO <em>TECH</em></span></a><p>Technology, made remarkable.</p></div><div><h2>Explore</h2><a href="index.html">Home</a><a href="products.html">Products</a><a href="contact.html">Contact</a></div><div><h2>Support</h2><a href="contact.html">Product help</a><a href="contact.html">Shipping</a><a href="contact.html">Warranty</a></div><div class="footer-news"><h2>Our promise</h2><p>Clear answers, considerate support, no unnecessary jargon.</p></div></div><div class="container footer-bottom"><p>© <span class="current-year">2026</span> RAMBO TECH.</p><p>Designed for what is next.</p></div></footer>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
